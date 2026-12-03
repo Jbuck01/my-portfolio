@@ -1,72 +1,71 @@
 {
-  "updated": "2026-12-02T12:35:34.366Z",
+  "updated": "2026-12-03T16:47:12.228Z",
   "stocks": {
     "sp500": {
-      "value": 7404.2001953125,
-      "date": "2026-12-01",
-      "prev": 7344.72998046875,
-      "prevDate": "2026-11-30"
+      "value": 7409.27001953125,
+      "date": "2026-12-03",
+      "prev": 7401.259765625,
+      "prevDate": "2026-12-02"
     },
     "dow": {
-      "value": 50935.328125,
-      "date": "2026-12-01",
-      "prev": 50823.73046875,
-      "prevDate": "2026-11-30"
+      "value": 51133.171875,
+      "date": "2026-12-03",
+      "prev": 51257.3203125,
+      "prevDate": "2026-12-02"
     },
     "nasdaq": {
-      "value": 24800.05078125,
-      "date": "2026-12-01",
-      "prev": 24479.2109375,
-      "prevDate": "2026-11-30"
+      "value": 24824.546875,
+      "date": "2026-12-03",
+      "prev": 24689.009765625,
+      "prevDate": "2026-12-02"
     },
     "nasdaq100": {
-      "value": 27523.76953125,
-      "date": "2026-12-01",
-      "prev": 27065.4296875,
-      "prevDate": "2026-11-30"
+      "value": 27699.498046875,
+      "date": "2026-12-03",
+      "prev": 27367.560546875,
+      "prevDate": "2026-12-02"
     },
     "russell2000": {
-      "value": 2766.06005859375,
-      "date": "2026-12-01",
-      "prev": 2751.260009765625,
-      "prevDate": "2026-11-30"
+      "value": 2773.239501953125,
+      "date": "2026-12-03",
+      "prev": 2781.239990234375,
+      "prevDate": "2026-12-02"
     },
     "vix": {
-      "value": 19.3799991607666,
-      "date": "2026-12-02",
-      "prev": 19.260000228881836,
-      "prevDate": "2026-12-01"
+      "value": 18.729999542236328,
+      "date": "2026-12-03",
+      "prev": 18.3799991607666,
+      "prevDate": "2026-12-02"
     },
     "qqq": {
-      "value": 670.010009765625,
-      "date": "2026-12-01",
-      "prev": 658.1500244140625,
-      "prevDate": "2026-11-30"
+      "value": 674.2050170898438,
+      "date": "2026-12-03",
+      "prev": 666.260009765625,
+      "prevDate": "2026-12-02"
     },
     "xlc": {
-      "value": 110.88999938964844,
-      "date": "2026-12-01",
-      "prev": 109.26000213623047,
-      "prevDate": "2026-11-30"
+      "value": 108.66999816894531,
+      "date": "2026-12-03",
+      "prev": 110.56999969482422,
+      "prevDate": "2026-12-02"
     },
     "botz": {
-      "value": 31.260000228881836,
-      "date": "2026-12-01",
-      "prev": 31.200000762939453,
-      "prevDate": "2026-11-30"
+      "value": 31.40999984741211,
+      "date": "2026-12-03",
+      "prev": 31.170000076293945,
+      "prevDate": "2026-12-02"
     }
   },
   "fred": {},
   "fx": {
     "eurusd": {
-      "value": 1.0907,
-      "date": "2026-12-01"
+      "value": 1.0827,
+      "date": "2026-12-03"
     }
   },
   "indexHistory": {
     "^GSPC": {
       "dates": [
-        "2025-12-02",
         "2025-12-03",
         "2025-12-04",
         "2025-12-05",
@@ -316,10 +315,11 @@
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
       ],
       "closes": [
-        6829.3701,
         6849.7202,
         6857.1201,
         6870.3999,
@@ -569,10 +569,11 @@
         7182.7798,
         7297.4902,
         7344.73,
-        7404.2002
+        7404.2002,
+        7401.2598,
+        7408.2998
       ],
       "volumes": [
-        4582290000,
         4736780000,
         4872440000,
         4944560000,
@@ -822,12 +823,13 @@
         5520150000,
         2936150000,
         6776830000,
-        5674420000
+        5674420000,
+        5130180000,
+        1135249000
       ]
     },
     "^NDX": {
       "dates": [
-        "2025-12-02",
         "2025-12-03",
         "2025-12-04",
         "2025-12-05",
@@ -1077,10 +1079,11 @@
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
       ],
       "closes": [
-        25555.8594,
         25606.5391,
         25581.6992,
         25692.0508,
@@ -1330,10 +1333,11 @@
         26046.9004,
         26726.3906,
         27065.4297,
-        27523.7695
+        27523.7695,
+        27367.5605,
+        27686.1523
       ],
       "volumes": [
-        7588580000,
         7962730000,
         7456860000,
         8248280000,
@@ -1583,12 +1587,13 @@
         11362660000,
         5545100000,
         11946120000,
-        9503560000
+        9503560000,
+        8325980000,
+        692316331
       ]
     },
     "^DJI": {
       "dates": [
-        "2025-12-02",
         "2025-12-03",
         "2025-12-04",
         "2025-12-05",
@@ -1838,10 +1843,11 @@
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
       ],
       "closes": [
-        47474.4609,
         47882.8984,
         47850.9414,
         47954.9883,
@@ -2091,10 +2097,11 @@
         50182.9492,
         50774.9414,
         50823.7305,
-        50935.3281
+        50935.3281,
+        51257.3203,
+        51101.1914
       ],
       "volumes": [
-        510900000,
         490380000,
         498740000,
         456100000,
@@ -2344,12 +2351,13 @@
         754710000,
         365400000,
         827380000,
-        606390000
+        606390000,
+        538000000,
+        258920956
       ]
     },
     "^RUT": {
       "dates": [
-        "2025-12-02",
         "2025-12-03",
         "2025-12-04",
         "2025-12-05",
@@ -2599,10 +2607,11 @@
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
       ],
       "closes": [
-        2464.98,
         2512.1399,
         2531.1599,
         2521.48,
@@ -2852,10 +2861,11 @@
         2704.0601,
         2750.3,
         2751.26,
-        2766.0601
+        2766.0601,
+        2781.24,
+        2773.3113
       ],
       "volumes": [
-        4582290000,
         4736780000,
         4872440000,
         4944560000,
@@ -3105,12 +3115,13 @@
         5520150000,
         2936150000,
         6776830000,
-        5674420000
+        5674420000,
+        5130180000,
+        0
       ]
     },
     "^VIX": {
       "dates": [
-        "2025-12-02",
         "2025-12-03",
         "2025-12-04",
         "2025-12-05",
@@ -3364,10 +3375,10 @@
         "2026-11-27",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ],
       "closes": [
-        16.59,
         16.08,
         15.78,
         15.41,
@@ -3621,7 +3632,8 @@
         23.81,
         21.96,
         19.26,
-        19.29
+        18.38,
+        18.81
       ],
       "volumes": [
         0,
@@ -3887,7 +3899,6 @@
       "symbol": "AAPL",
       "history": {
         "dates": [
-          "2025-12-02",
           "2025-12-03",
           "2025-12-04",
           "2025-12-05",
@@ -4137,10 +4148,11 @@
           "2026-11-25",
           "2026-11-27",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
         ],
         "closes": [
-          286.19,
           284.15,
           280.7,
           278.78,
@@ -4390,10 +4402,11 @@
           355.58,
           358.54,
           354,
-          351.19
+          351.19,
+          350.95,
+          345.1035
         ],
         "volumes": [
-          53669500,
           43538700,
           43989100,
           47265800,
@@ -4643,7 +4656,9 @@
           54285300,
           22683900,
           62214900,
-          38396200
+          38480700,
+          30759200,
+          13680423
         ]
       },
       "fundamentals": {
@@ -4657,18 +4672,18 @@
           "industry": "Consumer Electronics"
         },
         "quote": {
-          "price": 351.19,
-          "marketCap": 5103557279744,
+          "price": 345.08,
+          "marketCap": 5014765436928,
           "fiftyTwoWeekHigh": 360.83,
           "fiftyTwoWeekLow": 243.42
         },
         "valuation": {
-          "trailingPE": 39.415264,
-          "forwardPE": 33.216587,
-          "evToEbitda": 29.981,
-          "priceToSales": 10.658301,
-          "priceToBook": 45.53222,
-          "pegRatio": 4
+          "trailingPE": 38.427616,
+          "forwardPE": 32.638683,
+          "evToEbitda": 29.961,
+          "priceToSales": 10.472868,
+          "priceToBook": 44.740047,
+          "pegRatio": 3.96
         },
         "income": {
           "revenueTTM": 478833999872,
@@ -4677,7 +4692,7 @@
           "ebitdaMargin": 0.35813,
           "profitMargin": 0.27604,
           "netIncome": null,
-          "epsTrailing": 8.91,
+          "epsTrailing": 8.98,
           "epsForward": 10.57273
         },
         "balance": {
@@ -4690,7 +4705,7 @@
           "freeCashflow": 105658376192,
           "capex": null,
           "operatingCashflow": 145096998912,
-          "fcfYield": 0.0207028882797804
+          "fcfYield": 0.021069455295744673
         },
         "returns": {
           "roe": 1.42257,
@@ -4755,40 +4770,40 @@
       },
       "news": [
         {
-          "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ranking-magnificent-seven-most-least-122602194.html",
-          "publishedAt": "2026-12-02T12:26:02.000Z"
-        },
-        {
-          "title": "Business Leaders Pay Tributes to Warren Buffett Following Billionaire Investor's Death",
-          "publisher": "MT Newswires",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/business-leaders-pay-tributes-warren-120540965.html",
-          "publishedAt": "2026-12-02T12:05:40.000Z"
-        },
-        {
-          "title": "Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
-          "publisher": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html",
-          "publishedAt": "2026-12-02T12:00:44.000Z"
-        },
-        {
-          "title": "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
-          "publisher": "GlobeNewswire",
-          "link": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500889.html",
-          "publishedAt": "2026-12-02T11:55:00.000Z"
-        },
-        {
-          "title": "Michael Burry calls shorting 'a nasty habit' like gambling and cigarettes — and opens shorts on Apple and 'safe' stocks",
-          "publisher": "Moneywise",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-shorting-nasty-114500164.html",
-          "publishedAt": "2026-12-02T11:45:00.000Z"
-        },
-        {
-          "title": "Warren Buffett Expected Berkshire to Rise After His Death. History Shows What Usually Happens When a Legend Leaves.",
+          "title": "Michael Burry Is Betting Against Warren Buffett’s Favorite Stocks. It’s No Longer Just the AI Bubble He’s Targeting.",
           "publisher": "24/7 Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-expected-berkshire-rise-112733472.html",
-          "publishedAt": "2026-12-02T11:27:33.000Z"
+          "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-betting-against-warren-163218743.html",
+          "publishedAt": "2026-12-03T16:32:18.000Z"
+        },
+        {
+          "title": "Apple Is Facing Another ‘Crackgate.’ Is Its $5 Trillion Valuation Beginning to Crack, Too?",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apple-facing-another-crackgate-5-161523585.html",
+          "publishedAt": "2026-12-03T16:15:23.000Z"
+        },
+        {
+          "title": "Meta considers smartphone-like device as Muse AI reshapes hardware strategy",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/technology/ai/articles/meta-considers-smartphone-device-muse-161511167.html",
+          "publishedAt": "2026-12-03T16:15:11.000Z"
+        },
+        {
+          "title": "Bitcoin Nears ‘Death Cross.’ Crypto’s Existential Threat Could Come Faster Than Anyone Imagined.",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/5a4e1c6f-b3c6-3b29-8cb5-5d65b9150956/bitcoin-nears-%E2%80%98death-cross.%E2%80%99.html",
+          "publishedAt": "2026-12-03T16:13:00.000Z"
+        },
+        {
+          "title": "Jim Cramer Just Weighed In on Warren Buffett’s 5 Biggest Stock Bets. He Likes This One Better Than All of Them.",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-just-weighed-warren-160920578.html",
+          "publishedAt": "2026-12-03T16:09:20.000Z"
+        },
+        {
+          "title": "Prediction: Alphabet Stock Could Deliver 30% Gains Over the Next 12 Months",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-alphabet-stock-could-deliver-160330968.html",
+          "publishedAt": "2026-12-03T16:03:30.000Z"
         }
       ]
     },
@@ -4796,7 +4811,6 @@
       "symbol": "MSFT",
       "history": {
         "dates": [
-          "2025-12-02",
           "2025-12-03",
           "2025-12-04",
           "2025-12-05",
@@ -5046,10 +5060,11 @@
           "2026-11-25",
           "2026-11-27",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
         ],
         "closes": [
-          490,
           477.73,
           480.84,
           483.16,
@@ -5299,10 +5314,11 @@
           489.93,
           492.85,
           487.2,
-          475.46
+          475.46,
+          476.54,
+          467.5263
         ],
         "volumes": [
-          19562700,
           34615100,
           22318200,
           22608700,
@@ -5552,7 +5568,9 @@
           26759500,
           12489400,
           40284300,
-          34178800
+          34237000,
+          22935000,
+          7785968
         ]
       },
       "fundamentals": {
@@ -5566,17 +5584,17 @@
           "industry": "Software - Infrastructure"
         },
         "quote": {
-          "price": 475.46,
-          "marketCap": 3530858430464,
+          "price": 467.45,
+          "marketCap": 3471374548992,
           "fiftyTwoWeekHigh": 559.15,
           "fiftyTwoWeekLow": 349.2
         },
         "valuation": {
-          "trailingPE": 24.815239,
-          "forwardPE": 19.624556,
-          "evToEbitda": 17.503,
-          "priceToSales": 10.191686,
-          "priceToBook": 7.5051694,
+          "trailingPE": 24.397182,
+          "forwardPE": 19.293943,
+          "evToEbitda": 17.542,
+          "priceToSales": 10.019988,
+          "priceToBook": 7.3787313,
           "pegRatio": 1.54
         },
         "income": {
@@ -5599,7 +5617,7 @@
           "freeCashflow": 2994125056,
           "capex": null,
           "operatingCashflow": 195877994496,
-          "fcfYield": 0.0008479878519531958
+          "fcfYield": 0.0008625185826949785
         },
         "returns": {
           "roe": 0.34221,
@@ -5664,40 +5682,40 @@
       },
       "news": [
         {
-          "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
+          "title": "Mimecast Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/technology/ai/articles/mimecast-named-leader-2026-gartner-164000537.html",
+          "publishedAt": "2026-12-03T16:40:00.000Z"
+        },
+        {
+          "title": "Microsoft vs. Oracle: Which Technology Stock Is a Better Buy for 2027?",
           "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ranking-magnificent-seven-most-least-122602194.html",
-          "publishedAt": "2026-12-02T12:26:02.000Z"
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-vs-oracle-technology-stock-163324439.html",
+          "publishedAt": "2026-12-03T16:33:24.000Z"
         },
         {
-          "title": "Jim Cramer: “Anthropic Is Very Much the Key, Not Nvidia.” Its Stock Is Back Above $100",
+          "title": "Okta Soars 15% as Big Tech Urges Post-Quantum Switch: Cloudflare CEO Warns “Do Not Ignore This”",
           "publisher": "TIKR",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-anthropic-very-much-113627840.html",
-          "publishedAt": "2026-12-02T11:36:27.000Z"
+          "link": "https://finance.yahoo.com/markets/stocks/articles/okta-soars-15-big-tech-162656124.html",
+          "publishedAt": "2026-12-03T16:26:56.000Z"
         },
         {
-          "title": "Warren Buffett Expected Berkshire to Rise After His Death. History Shows What Usually Happens When a Legend Leaves.",
-          "publisher": "24/7 Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-expected-berkshire-rise-112733472.html",
-          "publishedAt": "2026-12-02T11:27:33.000Z"
+          "title": "What Is Danaher (DHR) Building With Its New AI Lab Partnership?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/danaher-dhr-building-ai-lab-162259142.html",
+          "publishedAt": "2026-12-03T16:22:59.000Z"
         },
         {
-          "title": "Microsoft executive delivers a $500 million warning",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-executive-delivers-500-million-112655922.html",
-          "publishedAt": "2026-12-02T11:26:55.000Z"
+          "title": "Desktop Virtualization in Manufacturing Market Forecast to Grow from $1.55 Billion (2025) to $5.26 Billion by 2035, Profiling Microsoft, AWS, Citrix, VMware, Nutanix, Dell & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/technology/articles/desktop-virtualization-manufacturing-market-forecast-160200051.html",
+          "publishedAt": "2026-12-03T16:02:00.000Z"
         },
         {
-          "title": "Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge",
-          "publisher": "Barrons.com",
-          "link": "https://finance.yahoo.com/m/0c785892-a461-33a3-960b-ac15d115bfaf/marvell-stock-falls-after.html",
-          "publishedAt": "2026-12-02T10:45:00.000Z"
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-          "publisher": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html",
-          "publishedAt": "2026-12-02T09:28:18.000Z"
+          "title": "Brazil Digital Transformation Market Forecast to Grow from $14.50 Billion (2025) to $51.44 Billion by 2035, Profiling TOTVS, Microsoft, Vivo, Itau Unibanco, Stefanini, Nubank & Other Key Players",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/technology/articles/brazil-digital-transformation-market-forecast-160100505.html",
+          "publishedAt": "2026-12-03T16:01:00.000Z"
         }
       ]
     },
@@ -5705,7 +5723,6 @@
       "symbol": "GOOGL",
       "history": {
         "dates": [
-          "2025-12-02",
           "2025-12-03",
           "2025-12-04",
           "2025-12-05",
@@ -5955,10 +5972,11 @@
           "2026-11-25",
           "2026-11-27",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
         ],
         "closes": [
-          315.81,
           319.63,
           317.62,
           321.27,
@@ -6208,10 +6226,11 @@
           273.1,
           274.96,
           295.16,
-          299.98
+          299.98,
+          291.63,
+          290.905
         ],
         "volumes": [
-          35854700,
           41838300,
           31240900,
           28851700,
@@ -6461,7 +6480,9 @@
           41283700,
           22623000,
           70487000,
-          41745900
+          41877600,
+          35659500,
+          8365778
         ]
       },
       "fundamentals": {
@@ -6475,18 +6496,18 @@
           "industry": "Internet Content & Information"
         },
         "quote": {
-          "price": 299.975,
-          "marketCap": 3687892647936,
+          "price": 290.905,
+          "marketCap": 3576386027520,
           "fiftyTwoWeekHigh": 408.61,
           "fiftyTwoWeekLow": 262.73
         },
         "valuation": {
-          "trailingPE": 15.664492,
-          "forwardPE": 19.609568,
-          "evToEbitda": 19.358,
-          "priceToSales": 7.828292,
-          "priceToBook": 5.5917497,
-          "pegRatio": 0.52
+          "trailingPE": 15.190862,
+          "forwardPE": 19.016655,
+          "evToEbitda": 18.805,
+          "priceToSales": 7.5915966,
+          "priceToBook": 5.4226785,
+          "pegRatio": 0.51
         },
         "income": {
           "revenueTTM": 471097999360,
@@ -6508,7 +6529,7 @@
           "freeCashflow": -1162499968,
           "capex": null,
           "operatingCashflow": 179550994432,
-          "fcfYield": -0.0003152206636629229
+          "fcfYield": -0.0003250487948042122
         },
         "returns": {
           "roe": 0.44286,
@@ -6518,7 +6539,7 @@
         "analyst": {
           "recommendationKey": "strong_buy",
           "recommendationMean": 1.38983,
-          "targetMean": 394.33185,
+          "targetMean": 394.38742,
           "targetHigh": 500,
           "targetLow": 300,
           "numberOfAnalysts": 54
@@ -6573,34 +6594,40 @@
       },
       "news": [
         {
-          "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ranking-magnificent-seven-most-least-122602194.html",
-          "publishedAt": "2026-12-02T12:26:02.000Z"
+          "title": "Okta Soars 15% as Big Tech Urges Post-Quantum Switch: Cloudflare CEO Warns “Do Not Ignore This”",
+          "publisher": "TIKR",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/okta-soars-15-big-tech-162656124.html",
+          "publishedAt": "2026-12-03T16:26:56.000Z"
         },
         {
-          "title": "Zoom Just Declared Its First-Ever Dividend and Joins 3 Other Tech Dividend Newcomers",
+          "title": "Broadcom Promised $21.7 Billion in AI Sales. December 9 Will Show If Google Worries Were Overdone",
+          "publisher": "TIKR",
+          "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-promised-21-7-billion-162037391.html",
+          "publishedAt": "2026-12-03T16:20:37.000Z"
+        },
+        {
+          "title": "Meta considers smartphone-like device as Muse AI reshapes hardware strategy",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/technology/ai/articles/meta-considers-smartphone-device-muse-161511167.html",
+          "publishedAt": "2026-12-03T16:15:11.000Z"
+        },
+        {
+          "title": "Jim Cramer Just Weighed In on Warren Buffett’s 5 Biggest Stock Bets. He Likes This One Better Than All of Them.",
           "publisher": "24/7 Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/zoom-just-declared-first-ever-121743429.html",
-          "publishedAt": "2026-12-02T12:17:43.000Z"
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-just-weighed-warren-160920578.html",
+          "publishedAt": "2026-12-03T16:09:20.000Z"
         },
         {
-          "title": "This Tech Company Is Quietly Growing Its AI Business. And No, It’s Not Alphabet or Amazon.",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/technology/ai/articles/tech-company-quietly-growing-ai-121502807.html",
-          "publishedAt": "2026-12-02T12:15:02.000Z"
+          "title": "Prediction: Alphabet Stock Could Deliver 30% Gains Over the Next 12 Months",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-alphabet-stock-could-deliver-160330968.html",
+          "publishedAt": "2026-12-03T16:03:30.000Z"
         },
         {
-          "title": "Business Leaders Pay Tributes to Warren Buffett Following Billionaire Investor's Death",
-          "publisher": "MT Newswires",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/business-leaders-pay-tributes-warren-120540965.html",
-          "publishedAt": "2026-12-02T12:05:40.000Z"
-        },
-        {
-          "title": "Cathie Wood Just Bought $6.1 Million of This Tumbling Crypto Stock",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-bought-6-115010767.html",
-          "publishedAt": "2026-12-02T11:50:10.000Z"
+          "title": "Is IonQ Stock Worth More Than Its Rivals?",
+          "publisher": "Trefis",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-stock-worth-more-rivals-160018111.html",
+          "publishedAt": "2026-12-03T16:00:18.000Z"
         }
       ]
     },
@@ -6608,7 +6635,6 @@
       "symbol": "AMZN",
       "history": {
         "dates": [
-          "2025-12-02",
           "2025-12-03",
           "2025-12-04",
           "2025-12-05",
@@ -6858,10 +6884,11 @@
           "2026-11-25",
           "2026-11-27",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
         ],
         "closes": [
-          234.42,
           232.38,
           229.11,
           229.53,
@@ -7111,10 +7138,11 @@
           244.43,
           254.12,
           258.74,
-          262.48
+          262.48,
+          262.47,
+          259.26
         ],
         "volumes": [
-          45785400,
           35495100,
           45683200,
           33117400,
@@ -7364,7 +7392,9 @@
           62479500,
           27263100,
           45768400,
-          56534200
+          56756400,
+          56801900,
+          14568597
         ]
       },
       "fundamentals": {
@@ -7378,18 +7408,18 @@
           "industry": "Internet Retail"
         },
         "quote": {
-          "price": 262.48,
-          "marketCap": 2838232563712,
+          "price": 259.26,
+          "marketCap": 2803414335488,
           "fiftyTwoWeekHigh": 287.2,
           "fiftyTwoWeekLow": 196
         },
         "valuation": {
-          "trailingPE": 21.21908,
-          "forwardPE": 24.023256,
+          "trailingPE": 20.958773,
+          "forwardPE": 23.728548,
           "evToEbitda": 16.486,
-          "priceToSales": 3.559113,
-          "priceToBook": 4.624628,
-          "pegRatio": 0.56
+          "priceToSales": 3.5154514,
+          "priceToBook": 4.567895,
+          "pegRatio": 0.57
         },
         "income": {
           "revenueTTM": 797455024128,
@@ -7411,7 +7441,7 @@
           "freeCashflow": -34731749376,
           "capex": null,
           "operatingCashflow": 168300003328,
-          "fcfYield": -0.012237104816589049
+          "fcfYield": -0.012389088882201969
         },
         "returns": {
           "roe": 0.27416,
@@ -7421,10 +7451,10 @@
         "analyst": {
           "recommendationKey": "strong_buy",
           "recommendationMean": 1.32258,
-          "targetMean": 326.49863,
+          "targetMean": 326.34033,
           "targetHigh": 405,
           "targetLow": 230,
-          "numberOfAnalysts": 59
+          "numberOfAnalysts": 60
         },
         "quarterly": {
           "dates": [
@@ -7476,40 +7506,40 @@
       },
       "news": [
         {
-          "title": "ServiceNow expands AWS partnership for AI agent governance",
-          "publisher": "Verdict",
-          "link": "https://finance.yahoo.com/news/servicenow-expands-aws-partnership-ai-123456926.html",
-          "publishedAt": "2026-12-02T12:34:56.000Z"
-        },
-        {
-          "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ranking-magnificent-seven-most-least-122602194.html",
-          "publishedAt": "2026-12-02T12:26:02.000Z"
-        },
-        {
-          "title": "This Tech Company Is Quietly Growing Its AI Business. And No, It’s Not Alphabet or Amazon.",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/technology/ai/articles/tech-company-quietly-growing-ai-121502807.html",
-          "publishedAt": "2026-12-02T12:15:02.000Z"
-        },
-        {
-          "title": "Astera Labs Soars 18% in a Week. Is Amazon Selling Trainium to Outsiders Really That Good?",
+          "title": "Marvell’s CEO Says There’s “No Longer a Market for Dedicated UAL Switches.” That’s a Warning for Astera Labs",
           "publisher": "TIKR",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-soars-18-week-120617958.html",
-          "publishedAt": "2026-12-02T12:06:17.000Z"
+          "link": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-says-no-longer-163142759.html",
+          "publishedAt": "2026-12-03T16:31:42.000Z"
         },
         {
-          "title": "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
-          "publisher": "GlobeNewswire",
-          "link": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500889.html",
-          "publishedAt": "2026-12-02T11:55:00.000Z"
-        },
-        {
-          "title": "Jim Cramer: “Anthropic Is Very Much the Key, Not Nvidia.” Its Stock Is Back Above $100",
+          "title": "Macron: Data Center Dependency on Nvidia Is “Very, Very High.” That’s Good News for Nvidia, for Now",
           "publisher": "TIKR",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-anthropic-very-much-113627840.html",
-          "publishedAt": "2026-12-02T11:36:27.000Z"
+          "link": "https://finance.yahoo.com/technology/ai/articles/macron-data-center-dependency-nvidia-161340927.html",
+          "publishedAt": "2026-12-03T16:13:40.000Z"
+        },
+        {
+          "title": "Bitcoin Nears ‘Death Cross.’ Crypto’s Existential Threat Could Come Faster Than Anyone Imagined.",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/5a4e1c6f-b3c6-3b29-8cb5-5d65b9150956/bitcoin-nears-%E2%80%98death-cross.%E2%80%99.html",
+          "publishedAt": "2026-12-03T16:13:00.000Z"
+        },
+        {
+          "title": "UPS Stock Rises as Its CEO Sounds Upbeat on Holiday Shipping",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ups-stock-rises-ceo-sounds-160730304.html",
+          "publishedAt": "2026-12-03T16:07:30.000Z"
+        },
+        {
+          "title": "Why AWS, not Prime packages, could power Amazon stock in 2027",
+          "publisher": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/technology/article/why-aws-not-prime-packages-could-power-amazon-stock-in-2027-155804357.html",
+          "publishedAt": "2026-12-03T15:58:04.000Z"
+        },
+        {
+          "title": "Amazon's Latest Chip Breakthrough Raises Stakes for Nvidia",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/technology/articles/amazons-latest-chip-breakthrough-raises-155759671.html",
+          "publishedAt": "2026-12-03T15:57:59.000Z"
         }
       ]
     },
@@ -7517,7 +7547,6 @@
       "symbol": "NVDA",
       "history": {
         "dates": [
-          "2025-12-02",
           "2025-12-03",
           "2025-12-04",
           "2025-12-05",
@@ -7767,10 +7796,11 @@
           "2026-11-25",
           "2026-11-27",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
         ],
         "closes": [
-          181.46,
           179.59,
           183.38,
           182.41,
@@ -8020,10 +8050,11 @@
           149.3,
           150.49,
           152.55,
-          156.67
+          156.67,
+          151.72,
+          150.755
         ],
         "volumes": [
-          182632200,
           165138000,
           167364900,
           143971100,
@@ -8273,7 +8304,9 @@
           366571900,
           185759600,
           282858200,
-          231589900
+          233019800,
+          204356000,
+          137023655
         ]
       },
       "fundamentals": {
@@ -8287,17 +8320,17 @@
           "industry": "Semiconductors"
         },
         "quote": {
-          "price": 156.67,
-          "marketCap": 3783110426624,
+          "price": 150.74,
+          "marketCap": 3639918723072,
           "fiftyTwoWeekHigh": 243.37,
           "fiftyTwoWeekLow": 124.5
         },
         "valuation": {
-          "trailingPE": 16.388075,
-          "forwardPE": 9.434951,
-          "evToEbitda": 15.279,
-          "priceToSales": 10.456127,
-          "priceToBook": 14.1629,
+          "trailingPE": 16.191193,
+          "forwardPE": 9.077836,
+          "evToEbitda": 14.789,
+          "priceToSales": 10.06036,
+          "priceToBook": 13.626831,
           "pegRatio": 0.17
         },
         "income": {
@@ -8307,7 +8340,7 @@
           "ebitdaMargin": 0.6724,
           "profitMargin": 0.62535,
           "netIncome": null,
-          "epsTrailing": 9.56,
+          "epsTrailing": 9.31,
           "epsForward": 16.60528
         },
         "balance": {
@@ -8320,7 +8353,7 @@
           "freeCashflow": 99241377792,
           "capex": null,
           "operatingCashflow": 158862999552,
-          "fcfYield": 0.02623274676138961
+          "fcfYield": 0.027264723567300638
         },
         "returns": {
           "roe": 1.17364,
@@ -8385,40 +8418,34 @@
       },
       "news": [
         {
-          "title": "Infinity Makes NVIDIA Nemotron 3.5 Super VL up to 3.9X Faster on NVIDIA DGX Station for Windows",
-          "publisher": "Business Wire",
-          "link": "https://finance.yahoo.com/technology/ai/articles/infinity-makes-nvidia-nemotron-3-123500533.html",
-          "publishedAt": "2026-12-02T12:35:00.000Z"
-        },
-        {
-          "title": "FusionLayer Launches AI-RAN and Enterprise Telecom Cloud Advisory Services",
-          "publisher": "Business Wire",
-          "link": "https://finance.yahoo.com/technology/ai/articles/fusionlayer-launches-ai-ran-enterprise-123000602.html",
-          "publishedAt": "2026-12-02T12:30:00.000Z"
-        },
-        {
-          "title": "Tech stocks pare gains as US lawmakers grill Nvidia's Huang",
-          "publisher": "AFP",
-          "link": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html",
-          "publishedAt": "2026-12-02T12:27:54.000Z"
-        },
-        {
-          "title": "'I had a hard time believing what he was saying': Lawmakers are dissatisfied with Huang's testimony",
+          "title": "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee, acknowledges chip smuggling",
           "publisher": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/article/i-had-a-hard-time-believing-what-he-was-saying-lawmakers-are-dissatisfied-with-huangs-testimony-122624199.html",
-          "publishedAt": "2026-12-02T12:26:24.000Z"
+          "link": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html",
+          "publishedAt": "2026-12-03T16:50:39.000Z"
         },
         {
-          "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ranking-magnificent-seven-most-least-122602194.html",
-          "publishedAt": "2026-12-02T12:26:02.000Z"
+          "title": "Stock market today: Dow, S&P 500, Nasdaq waver as crypto plunges amid encryption fears, Nvidia CEO Jensen Huang faces Senate hearing",
+          "publisher": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+          "publishedAt": "2026-12-03T16:45:13.000Z"
         },
         {
-          "title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
-          "publisher": "Investor's Business Daily",
-          "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html",
-          "publishedAt": "2026-12-02T12:24:42.000Z"
+          "title": "Coherent Soars 41% in a Week as AI Optics Rebound and a Director Buys More Than $50 Million of Stock",
+          "publisher": "TIKR",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/coherent-soars-41-week-ai-163613336.html",
+          "publishedAt": "2026-12-03T16:36:13.000Z"
+        },
+        {
+          "title": "Nvidia faces fresh scrutiny as CBS reports Lutnick interference in chip probes",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-faces-fresh-scrutiny-cbs-163257265.html",
+          "publishedAt": "2026-12-03T16:32:57.000Z"
+        },
+        {
+          "title": "Market Chatter: US Commerce Secretary Lutnick Impeded Probes Into Nvidia Chip Exports",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/technology/articles/market-chatter-us-commerce-secretary-162935202.html",
+          "publishedAt": "2026-12-03T16:29:35.000Z"
         }
       ]
     },
@@ -8426,7 +8453,6 @@
       "symbol": "TSLA",
       "history": {
         "dates": [
-          "2025-12-02",
           "2025-12-03",
           "2025-12-04",
           "2025-12-05",
@@ -8676,10 +8702,11 @@
           "2026-11-25",
           "2026-11-27",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
         ],
         "closes": [
-          429.24,
           446.74,
           454.53,
           455,
@@ -8929,10 +8956,11 @@
           380.14,
           400,
           413.73,
-          424.46
+          424.46,
+          424.59,
+          428.56
         ],
         "volumes": [
-          69336600,
           87483000,
           71906500,
           56427500,
@@ -9182,7 +9210,9 @@
           34915800,
           26634600,
           46547300,
-          34953000
+          35038900,
+          25984900,
+          12026708
         ]
       },
       "fundamentals": {
@@ -9196,17 +9226,17 @@
           "industry": "Auto Manufacturers"
         },
         "quote": {
-          "price": 424.46,
-          "marketCap": 1677787660288,
+          "price": 428.78,
+          "marketCap": 1694863589376,
           "fiftyTwoWeekHigh": 498.83,
           "fiftyTwoWeekLow": 297.38
         },
         "valuation": {
-          "trailingPE": 466.43954,
-          "forwardPE": 196.58025,
-          "evToEbitda": 161.262,
-          "priceToSales": 16.199553,
-          "priceToBook": 18.791393,
+          "trailingPE": 471.1868,
+          "forwardPE": 198.58096,
+          "evToEbitda": 161.312,
+          "priceToSales": 16.364426,
+          "priceToBook": 18.982647,
           "pegRatio": 40.78
         },
         "income": {
@@ -9229,7 +9259,7 @@
           "freeCashflow": 5210999808,
           "capex": null,
           "operatingCashflow": 18709999616,
-          "fcfYield": 0.003105875630951719
+          "fcfYield": 0.003074583607001989
         },
         "returns": {
           "roe": 0.03844,
@@ -9294,40 +9324,40 @@
       },
       "news": [
         {
-          "title": "My first Tesla Cybercab ride was nearly flawless —even when an accident blocked the road",
+          "title": "Tesla and SpaceX could merge by Christmas: report",
           "publisher": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/stocks/article/my-first-tesla-cybercab-ride-was-nearly-flawless-even-when-an-accident-blocked-the-road-123640723.html",
-          "publishedAt": "2026-12-02T12:36:40.000Z"
+          "link": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html",
+          "publishedAt": "2026-12-03T16:38:13.000Z"
         },
         {
-          "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ranking-magnificent-seven-most-least-122602194.html",
-          "publishedAt": "2026-12-02T12:26:02.000Z"
-        },
-        {
-          "title": "Musk Says Joining Tesla and SpaceX Is “A Good Idea”—The Hidden Clue Is What Comes First",
-          "publisher": "24/7 Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/musk-says-joining-tesla-spacex-121500490.html",
-          "publishedAt": "2026-12-02T12:15:00.000Z"
-        },
-        {
-          "title": "Tesla's $29,990 Cybercab Raises a Big Question: Who Will Own the Robotaxi Fleet?",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/technology/articles/teslas-29-990-cybercab-raises-120502694.html",
-          "publishedAt": "2026-12-02T12:05:02.000Z"
-        },
-        {
-          "title": "Tesla says FSD V15 is 25x safer, but there's a catch",
-          "publisher": "TheStreet",
-          "link": "https://finance.yahoo.com/technology/ai/articles/tesla-says-fsd-v15-25x-120300320.html",
-          "publishedAt": "2026-12-02T12:03:00.000Z"
-        },
-        {
-          "title": "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
+          "title": "Trends & Strategies in the Solar Powered EV Charging Station Market 2026-2035 Featuring Tesla, ChargePoint, ABB, SolarEdge Technologies, Beam Global, and Blink Charging",
           "publisher": "GlobeNewswire",
-          "link": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500889.html",
-          "publishedAt": "2026-12-02T11:55:00.000Z"
+          "link": "https://finance.yahoo.com/energy/articles/trends-strategies-solar-powered-ev-160700430.html",
+          "publishedAt": "2026-12-03T16:07:00.000Z"
+        },
+        {
+          "title": "Tesla reportedly suffers a setback in its ambitious AI plans",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/technology/ai/articles/tesla-reportedly-suffers-setback-ambitious-151618183.html",
+          "publishedAt": "2026-12-03T15:16:18.000Z"
+        },
+        {
+          "title": "Cathie Wood delivers a stark prediction for Nvidia stock",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/technology/ai/articles/cathie-wood-delivers-stark-prediction-150938091.html",
+          "publishedAt": "2026-12-03T15:09:38.000Z"
+        },
+        {
+          "title": "Subaru, BMW top Consumer Reports' auto brands again; Tesla notches best-ever finish",
+          "publisher": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html",
+          "publishedAt": "2026-12-03T15:00:00.000Z"
+        },
+        {
+          "title": "Elon Musk Says Bitcoin Is ‘Safe For Now’",
+          "publisher": "CryptoProwl",
+          "link": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-says-bitcoin-safe-145800302.html",
+          "publishedAt": "2026-12-03T14:58:00.000Z"
         }
       ]
     },
@@ -9335,7 +9365,6 @@
       "symbol": "META",
       "history": {
         "dates": [
-          "2025-12-02",
           "2025-12-03",
           "2025-12-04",
           "2025-12-05",
@@ -9585,10 +9614,11 @@
           "2026-11-25",
           "2026-11-27",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
         ],
         "closes": [
-          647.1,
           639.6,
           661.53,
           673.42,
@@ -9838,10 +9868,11 @@
           609.89,
           628.96,
           633.47,
-          647.97
+          647.97,
+          646.3,
+          632.2509
         ],
         "volumes": [
-          11640900,
           11134300,
           29874600,
           21207900,
@@ -10091,7 +10122,9 @@
           18668200,
           11143500,
           19381400,
-          14896900
+          14918200,
+          12056500,
+          4081547
         ]
       },
       "fundamentals": {
@@ -10105,18 +10138,18 @@
           "industry": "Internet Content & Information"
         },
         "quote": {
-          "price": 647.97,
-          "marketCap": 1656367480832,
+          "price": 632.27,
+          "marketCap": 1616234676224,
           "fiftyTwoWeekHigh": 779.82,
           "fiftyTwoWeekLow": 520.26
         },
         "valuation": {
-          "trailingPE": 21.378092,
-          "forwardPE": 18.222914,
-          "evToEbitda": 14.534,
-          "priceToSales": 6.855684,
-          "priceToBook": 6.0804,
-          "pegRatio": 1.35
+          "trailingPE": 20.860113,
+          "forwardPE": 17.781382,
+          "evToEbitda": 14.498,
+          "priceToSales": 6.6895747,
+          "priceToBook": 5.933075,
+          "pegRatio": 1.38
         },
         "income": {
           "revenueTTM": 241605001216,
@@ -10138,7 +10171,7 @@
           "freeCashflow": 16848499712,
           "capex": null,
           "operatingCashflow": 133087002624,
-          "fcfYield": 0.010171957555902347
+          "fcfYield": 0.010424537946038292
         },
         "returns": {
           "roe": 0.32264,
@@ -10203,40 +10236,40 @@
       },
       "news": [
         {
-          "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
+          "title": "Meta considers smartphone-like device as Muse AI reshapes hardware strategy",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/technology/ai/articles/meta-considers-smartphone-device-muse-161511167.html",
+          "publishedAt": "2026-12-03T16:15:11.000Z"
+        },
+        {
+          "title": "1 Stat That Makes Meta Platforms Hard to Ignore This December",
           "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ranking-magnificent-seven-most-least-122602194.html",
-          "publishedAt": "2026-12-02T12:26:02.000Z"
+          "link": "https://finance.yahoo.com/media-advertising/articles/1-stat-makes-meta-platforms-160501288.html",
+          "publishedAt": "2026-12-03T16:05:01.000Z"
         },
         {
-          "title": "If You Invest $1,000 in Meta Today, Here’s What It Could Be Worth by 2029",
-          "publisher": "24/7 Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/invest-1-000-meta-today-121744197.html",
-          "publishedAt": "2026-12-02T12:17:44.000Z"
+          "title": "Nebius Soars 10% on Snowflake Expansion: Enterprise Pipeline Is “Turning Into Live Customers”",
+          "publisher": "TIKR",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-soars-10-snowflake-expansion-155824128.html",
+          "publishedAt": "2026-12-03T15:58:24.000Z"
         },
         {
-          "title": "Zoom Just Declared Its First-Ever Dividend and Joins 3 Other Tech Dividend Newcomers",
-          "publisher": "24/7 Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/zoom-just-declared-first-ever-121743429.html",
-          "publishedAt": "2026-12-02T12:17:43.000Z"
+          "title": "CoreWeave's Latest Loan Raises Bigger Question for AI Stocks",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/technology/ai/articles/coreweaves-latest-loan-raises-bigger-155810883.html",
+          "publishedAt": "2026-12-03T15:58:10.000Z"
         },
         {
-          "title": "Tech, Media & Telecom Roundup: Market Talk",
-          "publisher": "The Wall Street Journal",
-          "link": "https://finance.yahoo.com/m/bd701163-a263-331d-9e6d-f739c115dc29/tech%2C-media-%26-telecom.html",
-          "publishedAt": "2026-12-02T11:27:00.000Z"
+          "title": "Meta's Multibillion-Dollar Chip Bet Raises Stakes for Nvidia",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/technology/articles/metas-multibillion-dollar-chip-bet-155731008.html",
+          "publishedAt": "2026-12-03T15:57:31.000Z"
         },
         {
-          "title": "MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway",
-          "publisher": "Barrons.com",
-          "link": "https://finance.yahoo.com/m/6351592f-0223-35a7-928f-829a8b15c751/mongodb-delivers-a-beat-and.html",
-          "publishedAt": "2026-12-02T10:41:00.000Z"
-        },
-        {
-          "title": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-alphabet-oracle-meta-platforms-102602821.html",
-          "publishedAt": "2026-12-02T10:26:02.000Z"
+          "title": "Meta Brings $299 Muse Charm Device To Retail Stores, Limits Availability To US Adults",
+          "publisher": "Stocktwits",
+          "link": "https://finance.yahoo.com/technology/ai/articles/meta-brings-299-muse-charm-154812267.html",
+          "publishedAt": "2026-12-03T15:48:12.000Z"
         }
       ]
     },
@@ -10244,7 +10277,6 @@
       "symbol": "JPM",
       "history": {
         "dates": [
-          "2025-12-02",
           "2025-12-03",
           "2025-12-04",
           "2025-12-05",
@@ -10494,10 +10526,11 @@
           "2026-11-25",
           "2026-11-27",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
         ],
         "closes": [
-          307.88,
           312.13,
           316.1,
           315.04,
@@ -10747,10 +10780,11 @@
           316.74,
           322.96,
           322.31,
-          324.11
+          324.11,
+          325.1,
+          321.72
         ],
         "volumes": [
-          7249000,
           8535300,
           9627800,
           6518900,
@@ -11000,7 +11034,9 @@
           7635600,
           3540200,
           9317300,
-          5733900
+          5733900,
+          5492900,
+          2009409
         ]
       },
       "fundamentals": {
@@ -11014,18 +11050,18 @@
           "industry": "Banks - Diversified"
         },
         "quote": {
-          "price": 324.11,
-          "marketCap": 860709584896,
+          "price": 321.72,
+          "marketCap": 854362750976,
           "fiftyTwoWeekHigh": 366.5,
           "fiftyTwoWeekLow": 279.1
         },
         "valuation": {
-          "trailingPE": 13.521485,
-          "forwardPE": 12.620923,
+          "trailingPE": 13.4949665,
+          "forwardPE": 12.527857,
           "evToEbitda": null,
-          "priceToSales": 4.5126414,
-          "priceToBook": 2.4498665,
-          "pegRatio": 1.58
+          "priceToSales": 4.4793653,
+          "priceToBook": 2.4318013,
+          "pegRatio": 1.59
         },
         "income": {
           "revenueTTM": 190732992512,
@@ -11034,7 +11070,7 @@
           "ebitdaMargin": 0,
           "profitMargin": 0.34592,
           "netIncome": null,
-          "epsTrailing": 23.97,
+          "epsTrailing": 23.84,
           "epsForward": 25.68037
         },
         "balance": {
@@ -11112,40 +11148,40 @@
       },
       "news": [
         {
-          "title": "JP Morgan stays 'overweight' on European banks but says investors must be selective",
-          "publisher": "Proactive",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/jp-morgan-stays-overweight-european-120000980.html",
-          "publishedAt": "2026-12-02T12:00:00.000Z"
+          "title": "Michael Burry Is Betting Against Warren Buffett’s Favorite Stocks. It’s No Longer Just the AI Bubble He’s Targeting.",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-betting-against-warren-163218743.html",
+          "publishedAt": "2026-12-03T16:32:18.000Z"
         },
         {
-          "title": "Wall Street Sees US Growth Slowing in 2027 as AI Boom Fades",
-          "publisher": "Bloomberg",
-          "link": "https://finance.yahoo.com/economy/articles/wall-street-sees-us-growth-110000031.html",
-          "publishedAt": "2026-12-02T11:00:00.000Z"
+          "title": "Dow Jones Today: What Investors Should Watch After the Opening Bell",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-today-investors-watch-154728980.html",
+          "publishedAt": "2026-12-03T15:47:28.000Z"
         },
         {
-          "title": "Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett",
-          "publisher": "Barrons.com",
-          "link": "https://finance.yahoo.com/m/da4c5584-cacf-3929-8398-33972e3728db/tim-cook%2C-jamie-dimon%2C-bill.html",
-          "publishedAt": "2026-12-02T10:47:00.000Z"
+          "title": "AlphaSense Secures $700 Million Funding From JPMorgan, Goldman Ahead of Potential 2027 IPO",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/technology/ai/articles/alphasense-secures-700-million-funding-154224326.html",
+          "publishedAt": "2026-12-03T15:42:24.000Z"
         },
         {
-          "title": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html",
-          "publishedAt": "2026-12-02T00:22:37.000Z"
+          "title": "Goldman Acquires NEOS Investments: Can It Gain Ground in Active ETFs?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/options/articles/goldman-acquires-neos-investments-gain-152500520.html",
+          "publishedAt": "2026-12-03T15:25:00.000Z"
         },
         {
-          "title": "Nebius Targets Up to $13 Billion in 2027 Sales. Can Capacity Catch Up?",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/technology/ai/articles/nebius-targets-13-billion-2027-001849992.html",
-          "publishedAt": "2026-12-02T00:18:49.000Z"
+          "title": "You Have $1 Million in Company Stock. Would You Sell It or Keep Betting on Your Employer?",
+          "publisher": "Benzinga",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/1-million-company-stock-sell-151945076.html",
+          "publishedAt": "2026-12-03T15:19:45.000Z"
         },
         {
-          "title": "Anthropic Raised $91.6 Billion in Its IPO. Its Compute Bill Is Climbing",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-raised-91-6-billion-001802600.html",
-          "publishedAt": "2026-12-02T00:18:02.000Z"
+          "title": "Is It Worth Investing in JPMorgan Chase & Co. (JPM) Based on Wall Street's Bullish Views?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-jpmorgan-chase-co-133003287.html",
+          "publishedAt": "2026-12-03T13:30:03.000Z"
         }
       ]
     },
@@ -11153,7 +11189,6 @@
       "symbol": "V",
       "history": {
         "dates": [
-          "2025-12-02",
           "2025-12-03",
           "2025-12-04",
           "2025-12-05",
@@ -11403,10 +11438,11 @@
           "2026-11-25",
           "2026-11-27",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
         ],
         "closes": [
-          329.62,
           329.61,
           327.1,
           331.24,
@@ -11656,10 +11692,11 @@
           424.39,
           429.56,
           428.75,
-          424.97
+          424.97,
+          433.11,
+          430.17
         ],
         "volumes": [
-          8201900,
           6296700,
           6277500,
           5266600,
@@ -11909,7 +11946,9 @@
           6591500,
           3689500,
           13703000,
-          6408600
+          6408600,
+          5708200,
+          2073627
         ]
       },
       "fundamentals": {
@@ -11923,17 +11962,17 @@
           "industry": "Credit Services"
         },
         "quote": {
-          "price": 424.97,
-          "marketCap": 792909053952,
+          "price": 430.17,
+          "marketCap": 802611265536,
           "fiftyTwoWeekHigh": 442.23,
           "fiftyTwoWeekLow": 293.89
         },
         "valuation": {
-          "trailingPE": 34.49432,
-          "forwardPE": 24.79347,
-          "evToEbitda": 24.74,
-          "priceToSales": 17.273579,
-          "priceToBook": 22.171963,
+          "trailingPE": 34.916397,
+          "forwardPE": 25.096848,
+          "evToEbitda": 25.208,
+          "priceToSales": 17.484941,
+          "priceToBook": 22.443262,
           "pegRatio": 2.05
         },
         "income": {
@@ -11956,7 +11995,7 @@
           "freeCashflow": 20983375872,
           "capex": null,
           "operatingCashflow": 23728001024,
-          "fcfYield": 0.026463786442360717
+          "fcfYield": 0.026143884060718832
         },
         "returns": {
           "roe": 0.63507,
@@ -11966,7 +12005,7 @@
         "analyst": {
           "recommendationKey": "strong_buy",
           "recommendationMean": 1.47619,
-          "targetMean": 454.10422,
+          "targetMean": 454.89368,
           "targetHigh": 500,
           "targetLow": 330,
           "numberOfAnalysts": 38
@@ -12021,40 +12060,40 @@
       },
       "news": [
         {
-          "title": "barq and Visa Expand Their Collaboration to Advance Digital Payments in Saudi Arabia",
-          "publisher": "ACCESS Newswire",
-          "link": "https://finance.yahoo.com/technology/articles/barq-visa-expand-collaboration-advance-122500861.html",
-          "publishedAt": "2026-12-02T12:25:00.000Z"
+          "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html",
+          "publishedAt": "2026-12-03T13:31:00.000Z"
         },
         {
-          "title": "Visa completes $2.4bn acquisition of fraud intelligence firm BioCatch",
-          "publisher": "Electronic Payments",
-          "link": "https://finance.yahoo.com/news/visa-completes-2-4bn-acquisition-110806830.html",
-          "publishedAt": "2026-12-02T11:08:06.000Z"
+          "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who’s Right?",
+          "publisher": "TIKR",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/5-big-funds-bought-starbucks-132733078.html",
+          "publishedAt": "2026-12-03T13:27:33.000Z"
         },
         {
-          "title": "Visa Has Had 5 Declines of 20% or More Since Going Public in 2008. It Set a New High After Each One.",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-had-5-declines-20-105002291.html",
-          "publishedAt": "2026-12-02T10:50:02.000Z"
+          "title": "Everli, Visa Sign Exclusive Payment Card Partnership",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/everli-visa-sign-exclusive-payment-131540512.html",
+          "publishedAt": "2026-12-03T13:15:40.000Z"
         },
         {
-          "title": "PSR tightens oversight of Mastercard and Visa’s UK card operations",
-          "publisher": "Electronic Payments",
-          "link": "https://finance.yahoo.com/news/psr-tightens-oversight-mastercard-visa-073733750.html",
-          "publishedAt": "2026-12-02T07:37:33.000Z"
-        },
-        {
-          "title": "AI Fraud Surge Altering The Investment Case For Visa (V)?",
+          "title": "Mastercard Stock And Payment Rivals Facing The Next Security Reset",
           "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ai-fraud-surge-altering-investment-220954758.html",
-          "publishedAt": "2026-12-01T22:09:54.000Z"
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-payment-rivals-facing-131130844.html",
+          "publishedAt": "2026-12-03T13:11:30.000Z"
         },
         {
-          "title": "The key AI worry that Visa’s BioCatch deal aims to solve",
-          "publisher": "American Banker",
-          "link": "https://finance.yahoo.com/technology/ai/articles/key-ai-worry-visa-biocatch-204502345.html",
-          "publishedAt": "2026-12-01T20:45:02.000Z"
+          "title": "Everli and Visa announce exclusive partnership to power every order, as Visa showcases Everli as its model for marketplace payments",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/small-business/articles/everli-visa-announce-exclusive-partnership-123000622.html",
+          "publishedAt": "2026-12-03T12:30:00.000Z"
+        },
+        {
+          "title": "American Express Taps Fetch's 13 Million Users: What Lies Ahead?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-taps-fetchs-13-122600443.html",
+          "publishedAt": "2026-12-03T12:26:00.000Z"
         }
       ]
     },
@@ -12062,7 +12101,6 @@
       "symbol": "BRK-B",
       "history": {
         "dates": [
-          "2025-12-02",
           "2025-12-03",
           "2025-12-04",
           "2025-12-05",
@@ -12312,10 +12350,11 @@
           "2026-11-25",
           "2026-11-27",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
         ],
         "closes": [
-          506.65,
           503.6,
           503.23,
           504.34,
@@ -12565,10 +12604,11 @@
           579.32,
           580.79,
           574.12,
-          573.72
+          573.72,
+          575.96,
+          571.235
         ],
         "volumes": [
-          3378000,
           3803200,
           3574800,
           3463700,
@@ -12818,7 +12858,9 @@
           4316700,
           2484400,
           7356100,
-          3425800
+          3573900,
+          4788100,
+          1152785
         ]
       },
       "fundamentals": {
@@ -12832,17 +12874,17 @@
           "industry": "Insurance - Diversified"
         },
         "quote": {
-          "price": 573.72,
-          "marketCap": 1218879160320,
+          "price": 571.11,
+          "marketCap": 1213334159360,
           "fiftyTwoWeekHigh": 596.92,
           "fiftyTwoWeekLow": 464.01
         },
         "valuation": {
-          "trailingPE": 16.066088,
-          "forwardPE": 25.144827,
+          "trailingPE": 15.984047,
+          "forwardPE": 25.030437,
           "evToEbitda": -2.04,
-          "priceToSales": 3.0829446,
-          "priceToBook": 0.001069549,
+          "priceToSales": 3.0689194,
+          "priceToBook": 0.0010646833,
           "pegRatio": 1.32
         },
         "income": {
@@ -12852,7 +12894,7 @@
           "ebitdaMargin": 0.30204,
           "profitMargin": 0.19497,
           "netIncome": null,
-          "epsTrailing": 35.71,
+          "epsTrailing": 35.73,
           "epsForward": 22.81662
         },
         "balance": {
@@ -12865,7 +12907,7 @@
           "freeCashflow": 52474249216,
           "capex": null,
           "operatingCashflow": 45105999872,
-          "fcfYield": 0.04305123175805517
+          "fcfYield": 0.043247978152761074
         },
         "returns": {
           "roe": 0.10574,
@@ -12908,21 +12950,21 @@
         },
         "epsTrend": {
           "dates": [
-            "2025-09-30",
             "2025-12-31",
             "2026-03-31",
+            "2026-06-30",
             "2026-09-30"
           ],
           "epsActual": [
-            6.2508,
             4.7281,
             5.2596,
+            6.0255,
             5.9381
           ],
           "epsEstimate": [
-            5.73466,
             5.16646,
             5.04888,
+            5.13264,
             6.13528
           ]
         },
@@ -12935,352 +12977,352 @@
     "MSFT": {
       "symbol": "MSFT",
       "longName": "Microsoft Corporation",
-      "trailingPE": 24.815239,
-      "evToEbitda": 17.503,
+      "trailingPE": 24.407099,
+      "evToEbitda": 17.542,
       "revenueGrowth": 0.188,
       "grossMargin": 0.67657,
       "roe": 0.34221,
-      "price": 475.46
+      "price": 467.64
     },
     "GOOGL": {
       "symbol": "GOOGL",
       "longName": "Alphabet Inc.",
-      "trailingPE": 15.664492,
-      "evToEbitda": 19.358,
+      "trailingPE": 15.190339,
+      "evToEbitda": 18.805,
       "revenueGrowth": 0.247,
       "grossMargin": 0.60857,
       "roe": 0.44286,
-      "price": 299.975
+      "price": 290.895
     },
     "AMZN": {
       "symbol": "AMZN",
       "longName": "Amazon.com, Inc.",
-      "trailingPE": 21.21908,
+      "trailingPE": 20.962812,
       "evToEbitda": 16.486,
       "revenueGrowth": 0.121,
       "grossMargin": 0.51374,
       "roe": 0.27416,
-      "price": 262.48
+      "price": 259.31
     },
     "META": {
       "symbol": "META",
       "longName": "Meta Platforms, Inc.",
-      "trailingPE": 21.378092,
-      "evToEbitda": 14.534,
+      "trailingPE": 20.861107,
+      "evToEbitda": 14.498,
       "revenueGrowth": 0.261,
       "grossMargin": 0.81034,
       "roe": 0.32264,
-      "price": 647.97
+      "price": 632.3001
     },
     "NVDA": {
       "symbol": "NVDA",
       "longName": "NVIDIA Corporation",
-      "trailingPE": 16.388075,
-      "evToEbitda": 15.279,
+      "trailingPE": 16.182062,
+      "evToEbitda": 14.789,
       "revenueGrowth": 1.032,
       "grossMargin": 0.74921,
       "roe": 1.17364,
-      "price": 156.67
+      "price": 150.655
     },
     "AAPL": {
       "symbol": "AAPL",
       "longName": "Apple Inc.",
-      "trailingPE": 39.415264,
-      "evToEbitda": 29.981,
+      "trailingPE": 38.426506,
+      "evToEbitda": 29.961,
       "revenueGrowth": 0.117,
       "grossMargin": 0.48786,
       "roe": 1.42257,
-      "price": 351.19
+      "price": 345.07
     },
     "ORCL": {
       "symbol": "ORCL",
       "longName": "Oracle Corporation",
-      "trailingPE": 17.31062,
-      "evToEbitda": 13.584,
+      "trailingPE": 17.088558,
+      "evToEbitda": 13.405,
       "revenueGrowth": 0.296,
       "grossMargin": 0.63957,
       "roe": 0.41192,
-      "price": 109.23
+      "price": 109.025
     },
     "NFLX": {
       "symbol": "NFLX",
       "longName": "Netflix, Inc.",
-      "trailingPE": 17.790087,
-      "evToEbitda": 16.286,
+      "trailingPE": 17.075146,
+      "evToEbitda": 16.075,
       "revenueGrowth": 0.118,
       "grossMargin": 0.50685,
       "roe": 0.53463,
-      "price": 61.02
+      "price": 59.08
     },
     "WMT": {
       "symbol": "WMT",
       "longName": "Walmart Inc.",
-      "trailingPE": 46.141304,
-      "evToEbitda": 23.639,
+      "trailingPE": 45.623188,
+      "evToEbitda": 23.517,
       "revenueGrowth": 0.052,
       "grossMargin": 0.2492,
       "roe": 0.20552999,
-      "price": 127.35
+      "price": 125.92
     },
     "COST": {
       "symbol": "COST",
       "longName": "Costco Wholesale Corporation",
-      "trailingPE": 51.881504,
-      "evToEbitda": 32.863,
+      "trailingPE": 52.94013,
+      "evToEbitda": 33.276,
       "revenueGrowth": 0.111,
       "grossMargin": 0.12765999,
       "roe": 0.28402,
-      "price": 1077.06
+      "price": 1096.39
     },
     "AMD": {
       "symbol": "AMD",
       "longName": "Advanced Micro Devices, Inc.",
-      "trailingPE": 99.0812,
-      "evToEbitda": 67.661,
+      "trailingPE": 105.001076,
+      "evToEbitda": 66.785,
       "revenueGrowth": 0.447,
       "grossMargin": 0.56,
       "roe": 0.1196,
-      "price": 463.7
+      "price": 491.405
     },
     "INTC": {
       "symbol": "INTC",
       "longName": "Intel Corporation",
       "trailingPE": null,
-      "evToEbitda": 18.039,
+      "evToEbitda": 17.472,
       "revenueGrowth": 0.209,
       "grossMargin": 0.40152,
       "roe": -0.0962,
-      "price": 62.54
+      "price": 63.5801
     },
     "AVGO": {
       "symbol": "AVGO",
       "longName": "Broadcom Inc.",
-      "trailingPE": 43.66028,
-      "evToEbitda": 31.905,
+      "trailingPE": 41.692097,
+      "evToEbitda": 31.768,
       "revenueGrowth": 0.855,
       "grossMargin": 0.75515,
       "roe": 0.44245,
-      "price": 341.86
+      "price": 343.9598
     },
     "TSM": {
       "symbol": "TSM",
       "longName": "Taiwan Semiconductor Manufacturing Company Limited",
-      "trailingPE": 23.674595,
-      "evToEbitda": 3.554,
+      "trailingPE": 24.54407,
+      "evToEbitda": 3.465,
       "revenueGrowth": 0.509,
       "grossMargin": 0.65846,
       "roe": 0.4186,
-      "price": 378.32
+      "price": 378.715
     },
     "QCOM": {
       "symbol": "QCOM",
       "longName": "QUALCOMM Incorporated",
-      "trailingPE": 13.438582,
-      "evToEbitda": 17.978,
+      "trailingPE": 13.587974,
+      "evToEbitda": 17.568,
       "revenueGrowth": -0.084,
       "grossMargin": 0.53103,
       "roe": 0.52814996,
-      "price": 170.67
+      "price": 168.355
     },
     "GM": {
       "symbol": "GM",
       "longName": "General Motors Company",
-      "trailingPE": 18.73523,
-      "evToEbitda": 9.398,
+      "trailingPE": 18.218962,
+      "evToEbitda": 9.229,
       "revenueGrowth": 0.029,
       "grossMargin": 0.11444,
       "roe": 0.06282,
-      "price": 85.62
+      "price": 80.71
     },
     "F": {
       "symbol": "F",
       "longName": "Ford Motor Company",
       "trailingPE": null,
-      "evToEbitda": 24.19,
+      "evToEbitda": 23.757,
       "revenueGrowth": -0.02,
       "grossMargin": 0.073860005,
       "roe": -0.18431999,
-      "price": 12.32
+      "price": 11.225
     },
     "TM": {
       "symbol": "TM",
       "longName": "Toyota Motor Corporation",
-      "trailingPE": 9.6893425,
-      "evToEbitda": 5.686,
+      "trailingPE": 9.647063,
+      "evToEbitda": 5.681,
       "revenueGrowth": 0.086,
       "grossMargin": 0.16929,
       "roe": 0.115839995,
-      "price": 213.65
+      "price": 211.5601
     },
     "RIVN": {
       "symbol": "RIVN",
       "longName": "Rivian Automotive, Inc.",
       "trailingPE": null,
-      "evToEbitda": -7.12,
+      "evToEbitda": -7.017,
       "revenueGrowth": 0.383,
       "grossMargin": 0.09167,
       "roe": -0.54879004,
-      "price": 12.46
+      "price": 12.295
     },
     "LCID": {
       "symbol": "LCID",
       "longName": "Lucid Group, Inc.",
       "trailingPE": null,
-      "evToEbitda": -2.382,
+      "evToEbitda": -2.377,
       "revenueGrowth": 0.041,
       "grossMargin": -0.90888,
       "roe": -1.55076,
-      "price": 2.83
+      "price": 2.7913
     },
     "SNAP": {
       "symbol": "SNAP",
       "longName": "Snap Inc.",
       "trailingPE": null,
-      "evToEbitda": 61.311,
+      "evToEbitda": 60.035,
       "revenueGrowth": 0.143,
       "grossMargin": 0.59243,
       "roe": -0.06784,
-      "price": 5.94
+      "price": 5.665
     },
     "PINS": {
       "symbol": "PINS",
       "longName": "Pinterest, Inc.",
-      "trailingPE": 85.16,
-      "evToEbitda": 40.307,
+      "trailingPE": 90.93751,
+      "evToEbitda": 40.559,
       "revenueGrowth": 0.119,
       "grossMargin": 0.78968,
       "roe": 0.04498,
-      "price": 21.29
+      "price": 21.825
     },
     "DIS": {
       "symbol": "DIS",
       "longName": "The Walt Disney Company",
-      "trailingPE": 23.264652,
-      "evToEbitda": 12.059,
+      "trailingPE": 23.122557,
+      "evToEbitda": 12.087,
       "revenueGrowth": 0.155,
       "grossMargin": 0.38022998,
       "roe": 0.09127,
-      "price": 130.98
+      "price": 130.18
     },
     "BAC": {
       "symbol": "BAC",
       "longName": "Bank of America Corporation",
-      "trailingPE": 11.595239,
+      "trailingPE": 11.363962,
       "evToEbitda": null,
       "revenueGrowth": 0.034,
       "grossMargin": 0,
       "roe": 0.1073,
-      "price": 48.7
+      "price": 47.615
     },
     "WFC": {
       "symbol": "WFC",
       "longName": "Wells Fargo & Company",
-      "trailingPE": 11.302358,
+      "trailingPE": 11.34502,
       "evToEbitda": null,
       "revenueGrowth": 0.004,
       "grossMargin": 0,
       "roe": 0.1291,
-      "price": 81.49
+      "price": 80.89
     },
     "C": {
       "symbol": "C",
       "longName": "Citigroup Inc.",
-      "trailingPE": 11.418024,
+      "trailingPE": 11.54922,
       "evToEbitda": null,
       "revenueGrowth": 0.08,
       "grossMargin": 0,
       "roe": 0.09353,
-      "price": 119.09
+      "price": 118.495
     },
     "GS": {
       "symbol": "GS",
       "longName": "The Goldman Sachs Group, Inc.",
-      "trailingPE": 12.207333,
+      "trailingPE": 12.170309,
       "evToEbitda": null,
       "revenueGrowth": 0.233,
       "grossMargin": 0.81287,
       "roe": 0.17712,
-      "price": 849.02
+      "price": 846.445
     },
     "MS": {
       "symbol": "MS",
       "longName": "Morgan Stanley",
-      "trailingPE": 13.863602,
+      "trailingPE": 13.827122,
       "evToEbitda": null,
       "revenueGrowth": 0.108,
       "grossMargin": 0.87307,
       "roe": 0.18035,
-      "price": 174.82
+      "price": 174.36
     },
     "MA": {
       "symbol": "MA",
       "longName": "Mastercard Incorporated",
-      "trailingPE": 34.611195,
-      "evToEbitda": 25.606,
+      "trailingPE": 34.690212,
+      "evToEbitda": 26.013,
       "revenueGrowth": 0.14,
       "grossMargin": 1,
       "roe": 2.31366,
-      "price": 661.42
+      "price": 662.93
     },
     "AXP": {
       "symbol": "AXP",
       "longName": "American Express Company",
-      "trailingPE": 17.718874,
+      "trailingPE": 17.684507,
       "evToEbitda": null,
       "revenueGrowth": 0.113,
       "grossMargin": 0.61954,
       "roe": 0.35933998,
-      "price": 314.51
+      "price": 313.9
     },
     "PYPL": {
       "symbol": "PYPL",
       "longName": "PayPal Holdings, Inc.",
-      "trailingPE": 11.38168,
-      "evToEbitda": 8.206,
+      "trailingPE": 11.09542,
+      "evToEbitda": 8.123,
       "revenueGrowth": 0.02,
       "grossMargin": 0.40548,
       "roe": 0.23825,
-      "price": 59.64
+      "price": 58.14
     },
     "COF": {
       "symbol": "COF",
       "longName": "Capital One Financial Corporation",
-      "trailingPE": 11.185049,
+      "trailingPE": 10.970588,
       "evToEbitda": null,
       "revenueGrowth": 0.062,
       "grossMargin": 0,
       "roe": 0.09392,
-      "price": 182.54
+      "price": 179.04
     },
     "FIS": {
       "symbol": "FIS",
       "longName": "Fidelity National Information Services, Inc.",
-      "trailingPE": 3.992526,
-      "evToEbitda": 9.149,
+      "trailingPE": 3.9170403,
+      "evToEbitda": 9.176,
       "revenueGrowth": 0.271,
       "grossMargin": 0.35731998,
       "roe": 0.23042,
-      "price": 26.71
+      "price": 26.205
     },
     "JPM": {
       "symbol": "JPM",
       "longName": "JPMorgan Chase & Co.",
-      "trailingPE": 13.521485,
+      "trailingPE": 13.489304,
       "evToEbitda": null,
       "revenueGrowth": 0.102,
       "grossMargin": 0,
       "roe": 0.18013,
-      "price": 324.11
+      "price": 321.585
     },
     "V": {
       "symbol": "V",
       "longName": "Visa Inc.",
-      "trailingPE": 34.49432,
-      "evToEbitda": 24.74,
+      "trailingPE": 34.90219,
+      "evToEbitda": 25.208,
       "revenueGrowth": 0.132,
       "grossMargin": 0.97678,
       "roe": 0.63507,
-      "price": 424.97
+      "price": 429.995
     }
   },
   "peerMap": {
